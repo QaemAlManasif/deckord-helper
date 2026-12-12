@@ -4,6 +4,8 @@ The small Windows helper for the **Deckord** widget for iCUE (CORSAIR XENEON EDG
 
 It replaces the Deckord Helper module of **Qaem Hub**, which is discontinued. It uses the same port and protocol, so the widget you already have keeps working: there's nothing to update in iCUE.
 
+**[Setup guide](SETUP.md)**: step-by-step setup and troubleshooting. Also on the QaemDev website: https://qaemdev.com/guides/deckord-setup
+
 ## Install
 
 1. **If Qaem Hub is installed, uninstall it first:** Settings > Apps > Installed apps > Qaem Hub > Uninstall. The installer refuses to run while Qaem Hub is installed.
@@ -25,4 +27,7 @@ Settings > Apps > Installed apps > **Deckord Helper** > Uninstall. Your settings
 
 ## Support
 
-https://qaemdev.com/products/deckord
+- [Setup guide](SETUP.md)
+- QaemDev website: https://qaemdev.com/guides/deckord-setup
+- https://qaemdev.com/products/deckord
+
