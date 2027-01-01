@@ -1,6 +1,6 @@
 # Set up Deckord
 
-> This guide is also on the QaemDev website: **[qaemdev.com/guides/deckord-setup](https://qaemdev.com/guides/deckord-setup)**. More guides, the product page and support are at [qaemdev.com/products/deckord-widget](https://qaemdev.com/products/deckord-widget).
+> This guide is also on the Requo website: **[requostore.com/guides/deckord-widget-setup](https://requostore.com/guides/deckord-widget-setup)**. The product page is [requostore.com/p/deckord](https://requostore.com/p/deckord).
 
 Deckord comes in two halves: the Stream Deck plugin, and the widget for the CORSAIR XENEON EDGE. Both control the Discord desktop app, and both use the same Discord application, which you register once.
 
@@ -13,8 +13,8 @@ Widgets you imported before the helper came out may still say **Qaem Hub** in th
 > **What you need**
 >
 > - **The Discord desktop app, open and logged in.** Deckord controls the app running on your PC. Discord in a browser tab won't work.
-> - **For Stream Deck:** Deckord from the Elgato Marketplace, and Stream Deck software 6.9 or newer on Windows 10 or later. Any Stream Deck works; a Stream Deck + also unlocks the dials and the touchstrip.
-> - **For the XENEON EDGE:** `deckord.icuewidget` from the [Elgato Marketplace](https://qaemdev.com/products/deckord-widget), and **Deckord Helper**, a free Windows app from this repo's [Releases](https://github.com/QaemAlManasif/deckord-helper/releases/latest).
+> - **For Stream Deck:** the Deckord plugin, and Stream Deck software 7.1 or newer (plugin 1.9.0 and older: 6.9) on Windows 10 or later. Any Stream Deck works; a Stream Deck + also unlocks the dials and the touchstrip.
+> - **For the XENEON EDGE:** the widget `deckord.icuewidget`, and **Deckord Helper**, a free Windows app: [version 1.8.0](https://github.com/QaemAlManasif/deckord-helper/releases/download/v1.8.0/DeckordHelper-1.8.0-x64.msi) for widget 2.0.0, or [version 1.6.0](https://github.com/QaemAlManasif/deckord-helper/releases/download/v1.6.0/DeckordHelper-1.6.0-x64.msi) for widget 1.9.0 and older.
 
 Discord Nitro isn't required. Deckord shows as **Disconnected** until you finish Part 1.
 
@@ -79,7 +79,7 @@ The widget needs **Deckord Helper**, a free Windows app, because Discord's deskt
 ### Install Deckord Helper
 
 1. **If Qaem Hub is installed, uninstall it first:** Settings > Apps > Installed apps > Qaem Hub > Uninstall. The installer refuses to run while Qaem Hub is installed.
-2. Download the latest **Deckord Helper** installer (`.msi`) from [Releases](https://github.com/QaemAlManasif/deckord-helper/releases/latest).
+2. Download the **Deckord Helper** installer (`.msi`) that fits your widget: [1.8.0](https://github.com/QaemAlManasif/deckord-helper/releases/download/v1.8.0/DeckordHelper-1.8.0-x64.msi) for widget 2.0.0, or [1.6.0](https://github.com/QaemAlManasif/deckord-helper/releases/download/v1.6.0/DeckordHelper-1.6.0-x64.msi) for widget 1.9.0 and older.
 3. Open the downloaded file. It installs for your Windows account only: no administrator rights and no restart. It starts with Windows, runs in the background, and there's nothing to configure.
 
 > **Expect a SmartScreen warning**
@@ -92,7 +92,7 @@ The widget needs **Deckord Helper**, a free Windows app, because Discord's deskt
 
 ### Import the widget in iCUE
 
-In **iCUE → XENEON EDGE → Widgets**, import `deckord.icuewidget` and place it on a screen area. For the details, see [Install an iCUE widget on the XENEON EDGE](https://qaemdev.com/guides/install-icue-widget).
+In **iCUE → XENEON EDGE → Widgets**, import `deckord.icuewidget` and place it on a screen area. For the details, see [Install an iCUE widget](https://requostore.com/guides/install-icue-widget).
 
 ### Enter your Discord credentials
 
@@ -118,13 +118,15 @@ After that the widget reuses its saved access across restarts and renews it sile
 
 - **Plugin and widget together.** Both can run at once. Each keeps its own connection to Discord, from the same application.
 - **Audio devices, voice processing and the soundboard.** These need Deckord Helper. Discord only plays soundboard sounds while you're in a voice channel.
-- **Updates.** Deckord Helper doesn't update itself. New versions are published in this repo's [Releases](https://github.com/QaemAlManasif/deckord-helper/releases); install the new `.msi` over the old one.
+- **Updates.** Deckord Helper doesn't update itself. New versions are published in this repo's [Releases](https://github.com/QaemAlManasif/deckord-helper/releases); install the new `.msi` over the old one. Update the widget and the helper together.
 - **Widget settings in iCUE.** Every preference except the two default-channel picks is also in iCUE's widget settings panel, next to **Size**. If you turn off the Preferences button in the header, long-press your avatar for about 0.6 seconds to get the dialog back.
 - **Where credentials live.** Stream Deck keeps them in its own settings. The helper keeps them at `%LOCALAPPDATA%\Deckord\helper-config.json`, and **Change credentials…** in the widget's Preferences clears them. Its log is `%LOCALAPPDATA%\Deckord\helper.log`.
 
 > **What Discord doesn't allow**
 >
-> Discord's local API doesn't support server-muting or server-deafening other users, sending messages, seeing who else is streaming, or viewing a stream, so Deckord can't do those.
+> Discord's local API doesn't support server-muting or server-deafening other users, so Deckord can't do those.
+>
+> Sending messages, watching a stream, sharing a window and marking chats as read (all Beta) work through Discord's own window instead, with widget 2.0.0 and helper 1.8.0. They may not work every time. Open the stream in Discord first, then tap **Watch** in the widget.
 
 ## Letting someone else use your application
 
@@ -183,4 +185,4 @@ The plugin uninstalls from the Stream Deck app. For the widget's helper, go to S
 
 ---
 
-More help: [the Deckord setup guide on qaemdev.com](https://qaemdev.com/guides/deckord-setup) · [Deckord on qaemdev.com](https://qaemdev.com/products/deckord-widget) · [all QaemDev guides](https://qaemdev.com/guides)
+More help: [setup guide](https://requostore.com/guides/deckord-widget-setup) · [Deckord](https://requostore.com/p/deckord) · [all guides](https://requostore.com/guides)
